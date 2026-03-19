@@ -2,6 +2,18 @@
     padding: 8vw 7vw 6vw;
     display: flex;
     justify-content: space-between;
+    align-items: center;
+    gap: 5vw;
+}
+
+.info_product .img_block {
+    flex: 0 0 520px;
+    max-width: 520px;
+}
+
+.info_product .about_product {
+    flex: 1 1 auto;
+    min-width: 0;
 }
 
 p {
@@ -27,10 +39,6 @@ h4 {
         margin-bottom: 50px;
     }
 
-    div {
-        display: flex;
-    }
-
     img {
         margin-top: 4px;
         margin-right: 5px;
@@ -47,6 +55,11 @@ h4 {
     gap: 10px;
 }
 
+.characteristic > div {
+    display: flex;
+    align-items: center;
+}
+
 .text {
     display: flex;
     flex-direction: column;
@@ -54,6 +67,17 @@ h4 {
 }
 
 .coffee {
+    border: 1px solid #6F4E37;
+    height: 520px;
+    width: 520px;
+    overflow: hidden;
+    max-width: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+/* На динамических страницах товара картинка часто имеет класс .img, а не .coffee */
+.info_product .img_block .img {
     border: 1px solid #6F4E37;
     height: 520px;
     width: 520px;
@@ -342,9 +366,5 @@ button {
 
     .checkbox {
         width: 200px;
-    }
-
-    .category {
-
     }
 }
